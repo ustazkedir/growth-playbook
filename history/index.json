@@ -1,6 +1,10 @@
 {
- "current": "2026-12-24",
+ "current": "2026-12-25",
  "briefs": [
+  {
+   "date": "2026-12-25",
+   "lead": "Quiet Christmas Eve: the lead story is SOCRadar's report that hackers used open-source ARTEX AI agents to attack or probe 51 US government organizations."
+  },
   {
    "date": "2026-12-24",
    "lead": "Sam Altman called for a new federal agency to regulate frontier AI, saying models are now smarter than people in some important ways."
@@ -120,10 +124,6 @@
   {
    "date": "2026-11-25",
    "lead": "OpenAI says GPT-6 models designed working proteins in the lab using only reasoning and code, with no biology-specific models."
-  },
-  {
-   "date": "2026-11-24",
-   "lead": "Nvidia's board unanimously reinstated Jensen Huang as CEO, and the stock jumped about 31% in one session."
   }
  ]
 }
