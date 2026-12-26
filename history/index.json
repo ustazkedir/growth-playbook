@@ -1,6 +1,10 @@
 {
- "current": "2026-12-25",
+ "current": "2026-12-26",
  "briefs": [
+  {
+   "date": "2026-12-26",
+   "lead": "Quiet holiday window, led by a WSJ report that North Korea's FaceStealer ring used Gemini, ChatGPT, Claude and Grok to steal over $400M in crypto."
+  },
   {
    "date": "2026-12-25",
    "lead": "Quiet Christmas Eve: the lead story is SOCRadar's report that hackers used open-source ARTEX AI agents to attack or probe 51 US government organizations."
@@ -120,10 +124,6 @@
   {
    "date": "2026-11-26",
    "lead": "The Washington Post reports Pentagon officials weighed using a wartime law to force Nvidia's board to reinstate Jensen Huang; the Pentagon denies it."
-  },
-  {
-   "date": "2026-11-25",
-   "lead": "OpenAI says GPT-6 models designed working proteins in the lab using only reasoning and code, with no biology-specific models."
   }
  ]
 }
