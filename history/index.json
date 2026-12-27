@@ -1,6 +1,10 @@
 {
- "current": "2026-12-26",
+ "current": "2026-12-27",
  "briefs": [
+  {
+   "date": "2026-12-27",
+   "lead": "Quiet holiday window: no major launches landed in the last 26 hours, and the live thread is Anthropic admitting Opus 5.6 is overcautious and not yet fixed."
+  },
   {
    "date": "2026-12-26",
    "lead": "Quiet holiday window, led by a WSJ report that North Korea's FaceStealer ring used Gemini, ChatGPT, Claude and Grok to steal over $400M in crypto."
@@ -120,10 +124,6 @@
   {
    "date": "2026-11-27",
    "lead": "Nvidia has reportedly told Dell and Supermicro to halt AI server shipments to four Southeast Asian countries under new US export rules."
-  },
-  {
-   "date": "2026-11-26",
-   "lead": "The Washington Post reports Pentagon officials weighed using a wartime law to force Nvidia's board to reinstate Jensen Huang; the Pentagon denies it."
   }
  ]
 }
