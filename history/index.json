@@ -1,6 +1,10 @@
 {
- "current": "2026-12-27",
+ "current": "2026-12-28",
  "briefs": [
+  {
+   "date": "2026-12-28",
+   "lead": "Mistral confirmed an intruder accessed some of its Vibe coding sandboxes, possibly exposing linked GitHub code, uploaded files and session history."
+  },
   {
    "date": "2026-12-27",
    "lead": "Quiet holiday window: no major launches landed in the last 26 hours, and the live thread is Anthropic admitting Opus 5.6 is overcautious and not yet fixed."
@@ -120,10 +124,6 @@
   {
    "date": "2026-11-28",
    "lead": "OpenAI countersued Apple on Nov 27, accusing it of trade secret theft and of pressuring the hardware suppliers both companies share."
-  },
-  {
-   "date": "2026-11-27",
-   "lead": "Nvidia has reportedly told Dell and Supermicro to halt AI server shipments to four Southeast Asian countries under new US export rules."
   }
  ]
 }
