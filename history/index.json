@@ -1,6 +1,10 @@
 {
- "current": "2026-12-28",
+ "current": "2026-12-29",
  "briefs": [
+  {
+   "date": "2026-12-29",
+   "lead": "Quiet holiday day: Anthropic pulled a hidden device-scanning test from Claude Desktop after a user exposed it, and says it is deleting the data."
+  },
   {
    "date": "2026-12-28",
    "lead": "Mistral confirmed an intruder accessed some of its Vibe coding sandboxes, possibly exposing linked GitHub code, uploaded files and session history."
@@ -120,10 +124,6 @@
   {
    "date": "2026-11-29",
    "lead": "Quiet holiday weekend: the biggest story is DeepSeek paying an outside lab to test whether its V4 Pro model could escape human control."
-  },
-  {
-   "date": "2026-11-28",
-   "lead": "OpenAI countersued Apple on Nov 27, accusing it of trade secret theft and of pressuring the hardware suppliers both companies share."
   }
  ]
 }
