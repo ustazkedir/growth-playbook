@@ -1,6 +1,10 @@
 {
- "current": "2026-12-30",
+ "current": "2026-12-31",
  "briefs": [
+  {
+   "date": "2026-12-31",
+   "lead": "The New York Times reports SpaceX engineers secretly used Anthropic's Claude to help train Grok for over a year, and Musk says he cut Claude off himself."
+  },
   {
    "date": "2026-12-30",
    "lead": "Google says a hacker used an employee credential to steal code from two Gemini 4 models over Christmas."
@@ -120,10 +124,6 @@
   {
    "date": "2026-12-01",
    "lead": "Anthropic delayed pretraining of its next frontier model to January and moved 100+ staff into safety, while OpenAI proposed caps on superintelligence."
-  },
-  {
-   "date": "2026-11-30",
-   "lead": "Quiet Sunday: 21 top cryptographers formed an incident review group as unverified rumors spread that AI labs can break encryption."
   }
  ]
 }
