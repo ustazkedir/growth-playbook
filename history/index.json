@@ -1,6 +1,10 @@
 {
- "current": "2026-12-31",
+ "current": "2027-01-01",
  "briefs": [
+  {
+   "date": "2027-01-01",
+   "lead": "SpaceXSI opened a Grok 5 beta on New Year's Eve, scoring 60 on Artificial Analysis, just behind GPT-6.3 Astra and Claude Opus 5.6."
+  },
   {
    "date": "2026-12-31",
    "lead": "The New York Times reports SpaceX engineers secretly used Anthropic's Claude to help train Grok for over a year, and Musk says he cut Claude off himself."
@@ -120,10 +124,6 @@
   {
    "date": "2026-12-02",
    "lead": "Amazon released Ergo, a 1.1-trillion-parameter open-weights coding model, at re:Invent for $1 per million input tokens."
-  },
-  {
-   "date": "2026-12-01",
-   "lead": "Anthropic delayed pretraining of its next frontier model to January and moved 100+ staff into safety, while OpenAI proposed caps on superintelligence."
   }
  ]
 }
