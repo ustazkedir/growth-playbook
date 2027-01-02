@@ -1,6 +1,10 @@
 {
- "current": "2027-01-01",
+ "current": "2027-01-02",
  "briefs": [
+  {
+   "date": "2027-01-02",
+   "lead": "Elon Musk's SpaceXSI opened a beta of Grok 5, its new flagship model, scoring close to OpenAI and Anthropic's best at a fraction of the price."
+  },
   {
    "date": "2027-01-01",
    "lead": "SpaceXSI opened a Grok 5 beta on New Year's Eve, scoring 60 on Artificial Analysis, just behind GPT-6.3 Astra and Claude Opus 5.6."
@@ -120,10 +124,6 @@
   {
    "date": "2026-12-03",
    "lead": "UK government testers say OpenAI's GPT-6 Astra and GPT-6.2 Astra solved their hardest cyber range end to end, meeting OpenAI's \"Critical\" cyber threshold."
-  },
-  {
-   "date": "2026-12-02",
-   "lead": "Amazon released Ergo, a 1.1-trillion-parameter open-weights coding model, at re:Invent for $1 per million input tokens."
   }
  ]
 }
